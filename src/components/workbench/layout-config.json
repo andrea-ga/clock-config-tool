@@ -1,0 +1,42 @@
+{
+  "global": {
+    "tabSetEnableMaximize": true,
+    "tabEnableClose": true,
+    "tabSetEnableDrag": true,
+    "tabSetEnableTabStrip": true,
+    "borderBarSize": 35,
+    "splitterSize": 8
+  },
+  "borders": [],
+  "layout": {
+    "type": "row",
+    "weight": 100,
+    "children": [
+      {
+        "type": "tabset",
+        "weight": 100,
+        "selected": 0,
+        "children": [
+          {
+            "type": "tab",
+            "name": "TC4 Clock Distribution Settings",
+            "component": "com.clock.views.TC4ClockView",
+            "enableClose": false
+          },
+          {
+            "type": "tab",
+            "name": "TC3 Clock Distribution Settings",
+            "component": "com.clock.views.TC3ClockView",
+            "enableClose": false
+          },
+          {
+            "type": "tab",
+            "name": "Advanced Settings",
+            "component": "com.clock.views.AdvancedSettingsView",
+            "enableClose": false
+          }
+        ]
+      }
+    ]
+  }
+}
